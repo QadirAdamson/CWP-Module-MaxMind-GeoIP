@@ -45,7 +45,6 @@ $(document).ready(function() {
     if (!$("#mn-geoip-sub").length) {
         var geoipItem = '<li id="mn-geoip-sub">'
             + '<a href="index.php?module=maxmind-geoip">'
-            + '<span class="icon16 icomoon-icon-earth" style="color: #2f80ed !important; margin-right: 6px;"></span>'
             + '<span class="txt">MaxMind GeoIP</span>'
             + '</a>'
             + '</li>';

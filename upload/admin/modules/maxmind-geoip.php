@@ -156,19 +156,39 @@ $initial_ip = !empty($client_ipv4) ? $client_ipv4 : $client_ipv6;
     background: #1b5fc0 !important;
     color: #ffffff !important;
 }
+ul.nav.nav-tabs {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    margin-bottom: 20px !important;
+    border-bottom: 2px solid #ddd !important;
+    list-style: none !important;
+    padding: 0 !important;
+}
+ul.nav.nav-tabs > li {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
 .nav-tab-link {
-    padding: 10px 18px;
-    display: block;
-    text-decoration: none;
-    border-radius: 4px 4px 0 0;
-    font-weight: bold;
-    cursor: pointer;
+    padding: 10px 18px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    text-decoration: none !important;
+    border-radius: 4px 4px 0 0 !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
 }
-.nav-tab-link.active {
+.nav-tab-link.active,
+.nav-tab-link.active:hover,
+.nav-tab-link.active:focus {
     background: #2f80ed !important;
-    color: #fff !important;
+    color: #ffffff !important;
 }
-.nav-tab-link.active i {
+.nav-tab-link.active i,
+.nav-tab-link.active span {
     color: #ffffff !important;
 }
 .nav-tab-link.inactive {
